@@ -1,4 +1,4 @@
-# Teresa Vu (group 14)
+# Teresa Vu (It was just me in group 14)
 
 # Number Theory: Addition
 
